@@ -35,8 +35,8 @@
   - [Vererbung und (Dynamische) Polymorphie](skript/java1/inheritance.md)
   - [Die Mutter aller Klassen](skript/java1/object.md)
 - Termin 9, 01.12.2026
-  - Abstrakte und finale Klassen und Methoden
-  - Schnittstellen (Interfaces) und Listen
+  - [Abstrakte und finale Klassen und Methoden](skript/java1/abstract-and-final.md)
+  - [Schnittstellen (Interfaces) und Listen](skript/java1/interfaces.md)
 - Termin 10, 10.12.2026
   - Klausurvorbereitung
 
