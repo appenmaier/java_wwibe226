@@ -5,7 +5,7 @@ import java.util.Objects;
 /**
  * Represents a flashlight powered by a rechargeable battery.
  */
-public class FlashLight extends Light {
+public final class FlashLight extends Light {
 
    /* Attributes */
    private double energyLevel;

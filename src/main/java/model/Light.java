@@ -3,7 +3,7 @@ package model;
 /**
  * Base class for light sources that can be switched on or off.
  */
-public class Light {
+public abstract class Light {
 
    /* Attributes */
    protected boolean isOn;
@@ -15,7 +15,7 @@ public class Light {
    }
 
    /** Switches the light off. */
-   public void switchOff() {
+   public final void switchOff() {
       isOn = false;
    }
 
@@ -24,9 +24,7 @@ public class Light {
     *
     * @return {@code true} if the light is switched on
     */
-   public boolean isShining() {
-      return isOn;
-   }
+   public abstract boolean isShining();
 
    public boolean isOn() {
       return isOn;

@@ -1,7 +1,7 @@
 package model;
 
 /** Represents a table lamp that can be connected to power and switched on or off. */
-public class TableLight extends Light {
+public class TableLight extends Light implements WiredDevice {
 
    /* Attributes */
    private boolean isConnected;
@@ -11,7 +11,6 @@ public class TableLight extends Light {
    private static int numberOfTableLights;
 
    /* Methods */
-
    /**
     * Creates a new table lamp with the given plug type and increments the shared instance counter.
     *
@@ -28,11 +27,13 @@ public class TableLight extends Light {
    }
 
    /** Connects the lamp to the power supply. */
+   @Override
    public void plugIn() {
       isConnected = true;
    }
 
    /** Disconnects the lamp from the power supply. */
+   @Override
    public void pullThePlug() {
       isConnected = false;
    }
