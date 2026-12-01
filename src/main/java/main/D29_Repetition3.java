@@ -45,8 +45,8 @@ public class D29_Repetition3 {
       Scanner scanner = new Scanner(file);
 
       while (scanner.hasNextLine()) {
-         String line = scanner.nextLine(); // "DEFAULT;YELLOW_SPACE_MARINE;YELLOW_LEGS;2"
-         String[] tokens = line.split(";"); // ["DEFAULT"]["YELLOW_SPACE_MARINE"]["YELLOW_LEGS"]["2"]
+         String line = scanner.nextLine(); // "DEFAULT;ASTRONAUT;DEFAULT;2"
+         String[] tokens = line.split(";"); // ["DEFAULT"]["ASTRONAUT"]["DEFAULT"]["2"]
 
          LegoFigureHead head = LegoFigureHead.valueOf(tokens[0]);
          LegoFigureTorso torso = LegoFigureTorso.valueOf(tokens[1]);

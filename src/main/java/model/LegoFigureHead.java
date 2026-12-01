@@ -5,6 +5,6 @@ package model;
  */
 public enum LegoFigureHead {
 
-   DEFAULT, PIRATE, SAD
+   DEFAULT, PIRATE
 
 }

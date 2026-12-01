@@ -5,6 +5,6 @@ package model;
  */
 public enum LegoFigureTorso {
 
-   YELLOW_SPACE_MARINE, RED_KNIGHT, PIRATE, RAIDER
+   ASTRONAUT, KNIGHT, PIRATE, OUTLAW
 
 }

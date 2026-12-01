@@ -5,8 +5,7 @@ package model;
  */
 public enum LegoFigureLegs {
 
-   YELLOW_LEGS("Yellow Default", "Yellow Default"), RED_LEGS("Red Default",
-         "Red Default"), PIRATE_LEGS("Wooden Leg", "Default");
+   DEFAULT("Default", "Default"), PIRATE("Wooden Leg", "Default");
 
    /* Attributes */
    private final String leftLeg;
