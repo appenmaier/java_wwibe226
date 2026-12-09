@@ -1,6 +1,6 @@
 # Aufgabe 3 (30 Punkte)
 
-## Klasse CareInstructions
+## Klasse _CareInstructions_
 
 ```java
 public class CareInstructions { // 0,5
@@ -78,7 +78,7 @@ public class Nursery { // 0,5
 } // 15,5
 ```
 
-## Klasse MainClass
+## Klasse _MainClass_
 
 ```java
 public class MainClass { // 0,5
