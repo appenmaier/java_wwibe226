@@ -1,6 +1,6 @@
 # Aufgabe 2 (25 Punkte)
 
-## Klasse TerrainDice
+## Klasse _TerrainDice_
 
 ```java
 public class TerrainDice { // 0,5
@@ -19,7 +19,7 @@ public class TerrainDice { // 0,5
 } // 5
 ```
 
-## Klasse MainClass
+## Klasse _MainClass_
 
 ```java
 public class MainClass { // 0,5

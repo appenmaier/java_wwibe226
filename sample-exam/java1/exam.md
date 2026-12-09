@@ -9,6 +9,13 @@
 - Die Konsolenausgaben-Methoden der Klasse **PrintStream** dürfen sinnvoll gekürzt geschrieben werden (zum Beispiel **syso("Hello World")** statt **System.out.println("Hello World")**)
 - Methoden- und Attributsbezeichner dürfen sinnvoll gekürzt geschrieben werden (zum Beispiel **getLWMCP()** statt **getLectureWithMostCreditPoints()**)
 
+## Aufgaben
+
+- [Aufgabe 1 (18 Punkte)](task-1.md) ([Musterlösung](solution-1.md))
+- [Aufgabe 2 (25 Punkte)](task-2.md) ([Musterlösung](solution-2.md))
+- [Aufgabe 3 (30 Punkte)](task-3.md) ([Musterlösung](solution-3.md))
+- [Aufgabe 4 (28 Punkte)](task-4.md) ([Musterlösung](solution-4.md))
+
 ## Wörterbuch
 
 **Aufgabe 2**
@@ -41,13 +48,6 @@
 | jersey          | Trikot      |
 | player          | Spieler     |
 | save percentage | Fangquote   |
-
-## Aufgaben
-
-- [Aufgabe 1 (18 Punkte)](task01.md) ([Musterlösung](solution01.md))
-- [Aufgabe 2 (25 Punkte)](task02.md) ([Musterlösung](solution02.md))
-- [Aufgabe 3 (30 Punkte)](task03.md) ([Musterlösung](solution03.md))
-- [Aufgabe 4 (28 Punkte)](task04.md) ([Musterlösung](solution04.md))
 
 ## Cheatsheet
 

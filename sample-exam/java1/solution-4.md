@@ -1,6 +1,6 @@
 # Aufgabe 4 (28 Punkte)
 
-## Klasse GoalKeeper
+## Klasse _GoalKeeper_
 
 ```java
 public class GoalKeeper extends AbstractPlayer { // 1
@@ -19,7 +19,7 @@ public class GoalKeeper extends AbstractPlayer { // 1
 } // 4,5
 ```
 
-## Klasse SoccerTeam
+## Klasse _SoccerTeam_
 
 ```java
 public class SoccerTeam { // 0,5
@@ -54,7 +54,7 @@ public class SoccerTeam { // 0,5
 } // 11,5
 ```
 
-## Klasse PlayerReader
+## Klasse _PlayerReader_
 
 ```java
 public class PlayerReader { // 0,5
