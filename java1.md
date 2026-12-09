@@ -26,7 +26,7 @@
   - [Datenkapselung](skript/java1/data-encapsulation.md)
   - [Konstruktoren und überladene Methoden](skript/java1/constructors.md)
   - [String toString()](skript/java1/tostring.md)
-  - [LEGO-Wiederholung 1: Objekte und Aufzählungen](skript/java1/lego-repetition1.md)
+  - [LEGO-Wiederholung 1: Objekte und Methoden](skript/java1/lego-repetition1.md)
 - Termin 7, 24.11.2026
   - [Statische und nichtstatische Elemente](skript/java1/static-and-nonstatic.md)
   - [ArrayLists und For-Each-Schleife](skript/java1/arraylists.md)
@@ -36,13 +36,13 @@
   - [Klassendiagramme](skript/java1/class-diagrams.md)
   - [Vererbung und (Dynamische) Polymorphie](skript/java1/inheritance.md)
   - [Die Mutter aller Klassen](skript/java1/object.md)
-  - [LEGO-Wiederholung 3: Viele Figuren aus einer Datei](skript/java1/lego-repetition3.md)
+  - [LEGO-Wiederholung 3: Java API – Aufzählungen und viele Figuren aus einer Datei](skript/java1/lego-repetition3.md)
 - Termin 9, 01.12.2026
   - [Abstrakte und finale Klassen und Methoden](skript/java1/abstract-and-final.md)
   - [Schnittstellen (Interfaces) und Listen](skript/java1/interfaces.md)
   - [LEGO-Wiederholung 4: Vererbung und Polymorphie](skript/java1/lego-repetition4.md)
-  - [LEGO-Wiederholung 5: Schnittstellen (Interfaces)](skript/java1/lego-repetition5.md)
 - Termin 10, 10.12.2026
+  - [LEGO-Wiederholung 5: Schnittstellen (Interfaces)](skript/java1/lego-repetition5.md)
   - Klausurvorbereitung
 
 ## Gestaltungsprinzipien

@@ -1,18 +1,16 @@
-# Wiederholung 5: Schnittstellen (Interfaces) (LEGO-Figuren)
+# LEGO-Figuren-Wiederholung 5: Schnittstellen (Interfaces)
 
-| Schritt | Neues Konzept |
-| ------- | ------------- |
-| [Wiederholung 1](lego-repetition1.md) | Objekte erzeugen, Methoden aufrufen, Aufzählungen (Enums) als Parameter |
-| [Wiederholung 2](lego-repetition2.md) | Umstieg auf Datenkapselung: `private` Felder mit Gettern und Settern |
-| [Wiederholung 3](lego-repetition3.md) | `ArrayList`, Einlesen aus einer Datei mit `Scanner` |
-| [Wiederholung 4](lego-repetition4.md) | Vererbung, Up-/Downcast, dynamische Polymorphie |
-| **Wiederholung 5** | **Schnittstellen (Interfaces): die `kann-etwas`-Beziehung** *(Demo 34 folgt)* |
-
----
+| Schritt                               | Neues Konzept                                                                                        |
+| ------------------------------------- | ---------------------------------------------------------------------------------------------------- |
+| [Wiederholung 1](lego-repetition1.md) | Objekte erzeugen, Methoden aufrufen                                                                  |
+| [Wiederholung 2](lego-repetition2.md) | Umstieg auf Datenkapselung: `private` Felder mit Gettern und Settern                                 |
+| [Wiederholung 3](lego-repetition3.md) | Java API: Aufzählungen (Enums), `ArrayList`, Wrapper-Klassen, Einlesen aus einer Datei mit `Scanner` |
+| [Wiederholung 4](lego-repetition4.md) | Vererbung, Up-/Downcast, dynamische Polymorphie                                                      |
+| **Wiederholung 5**                    | **Schnittstellen (Interfaces): die `kann-etwas`-Beziehung**                                          |
 
 Die Vererbung aus [Wiederholung 4](lego-repetition4.md) bildet die
-*ist-ein*-Beziehung ab (`PirateFigure` **ist eine** `LegoFigure`). Ein Interface
-ergänzt dazu eine *kann-etwas*-Beziehung, die quer zur Vererbungshierarchie
+_ist-ein_-Beziehung ab (`PirateFigure` **ist eine** `LegoFigure`). Ein Interface
+ergänzt dazu eine _kann-etwas_-Beziehung, die quer zur Vererbungshierarchie
 liegt.
 
 Als Beispiel dient das Interface `Equippable`: Jede Figur, die ausgerüstet
@@ -24,18 +22,24 @@ mit Demo 34.
 - `equip(tool)` soll ein Werkzeug in die nächste freie Hand legen.
 - `isEquipped()` soll sagen, ob die Figur mindestens ein Werkzeug trägt.
 
-Zentrale Lernziele:
+## Zentrale Lernziele
 
 - Ein Interface mit `interface` deklarieren und mit `implements` realisieren.
-- Den Unterschied zwischen `extends` (*ist-ein*, Vererbung) und `implements`
-  (*kann-etwas*, Realisierung) verstehen.
+- Den Unterschied zwischen `extends` (_ist-ein_, Vererbung) und `implements`
+  (_kann-etwas_, Realisierung) verstehen.
 - **Polymorphie quer zur Hierarchie:** eine `ArrayList<Equippable>` kann Piraten
   und Astronauten gemischt enthalten, obwohl diese außer `LegoFigure` nichts
   gemeinsam haben.
 
+## Klassendiagramm
+
 Im Diagramm ist das neu zu implementierende Interface `Equippable` weiß
 hervorgehoben; `LegoFigure` realisiert es (`implements`, gestrichelt), die
-Subklassen erben weiterhin per `extends` (durchgezogen).
+Subklassen erben weiterhin per `extends` (durchgezogen). Die vom Interface
+stammenden Methoden `equip(...)` und `isEquipped()` sind in `LegoFigure`
+aufgeführt. `AstronautFigure` überschreibt `equip(...)` und führt die Methode
+deshalb ebenfalls auf; `isEquipped()` wird unverändert von `LegoFigure`
+geerbt.
 
 ```mermaid
 classDiagram
@@ -65,6 +69,8 @@ classDiagram
       +setRightTool(rightTool: String) void
       +walk() void
       +executeAction(action: String) void
+      +equip(tool: String) void
+      +isEquipped() boolean
    }
 
    class PirateFigure {
@@ -79,6 +85,7 @@ classDiagram
       +setJetPack(hasJetPack: boolean) void
       +hasJetPack() boolean
       +walk() void
+      +equip(tool: String) void
    }
 
    Equippable <|.. LegoFigure : implements
@@ -88,13 +95,10 @@ classDiagram
    style Equippable fill:#fff,stroke:#000
 ```
 
----
+## Quellcode
 
-**Quellcode zu diesem Schritt:**
-
-Das Interface `Equippable` und seine Realisierung folgen mit Demo 34. Betroffen
-sein werden:
-
-- [`LegoFigure.java`](../../src/main/java/model/LegoFigure.java) — wird das Interface realisieren
-- [`PirateFigure.java`](../../src/main/java/model/PirateFigure.java) — wird die Realisierung erben
-- [`AstronautFigure.java`](../../src/main/java/model/AstronautFigure.java) — wird die Realisierung erben
+- `Demo34_Repetition5.java` — die Demo mit Interfaces
+- `Interface.java` — das Interface
+- [`LegoFigure.java`](../../src/main/java/model/LegoFigure.java) — realisiert das Interface
+- [`PirateFigure.java`](../../src/main/java/model/PirateFigure.java) — erbt die Realisierung
+- [`AstronautFigure.java`](../../src/main/java/model/AstronautFigure.java) — erbt die Realisierung
