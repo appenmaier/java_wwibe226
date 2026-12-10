@@ -22,12 +22,12 @@ Name des Skispringers: Anna
 Name des Skispringers: Bob
 
 Runde 1:
-Anna: Gesamtweite 98m (Weite 98 m, Bonus 0m, Windstille)
-Bob: Gesamtweite 91m (Weite 96 m, Bonus -5m, Gegenwind)
+Anna: Gesamtweite 98m (Weite 98m, Bonus 0m, Windstille)
+Bob: Gesamtweite 91m (Weite 96m, Bonus -5m, Gegenwind)
 
 Runde 2:
-Anna: Gesamtweite 205m (Weite 102 m, Bonus 5m, Rückenwind)
-Bob: Gesamtweite 179m (Weite 88 m, Bonus 0m, Windstille)
+Anna: Gesamtweite 205m (Weite 102m, Bonus 5m, Rückenwind)
+Bob: Gesamtweite 179m (Weite 88m, Bonus 0m, Windstille)
 
 Runde 3:
 Anna: Gesamtweite 299m (Weite 99m, Bonus -5m, Gegenwind)
