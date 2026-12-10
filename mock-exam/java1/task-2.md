@@ -8,31 +8,30 @@ Die Methode **Wind rollTheDice()** soll mit einem Zufallszahlenwürfel von 0 bis
 
 ## Spielablauf
 
-- Zu Beginn des Wettkampfs soll die Anzahl der Skispringer eingegeben werden; die Anzahl muss nicht überprüft werden
+- Zu Beginn des Wettkampfs soll die Anzahl der Skispringer eingegeben werden
 - Anschließend sollen die Namen aller Skispringer eingegeben werden; die Skispringer sollen in einer Liste gespeichert werden
 - Der Wettkampf besteht aus **3 Runden**; in jeder Runde springt jeder Skispringer einmal
 - Bei jedem Sprung soll zunächst der Wind gewürfelt werden; die Sprungweite ergibt sich aus einer zufälligen Weite zwischen **80** und **120** Metern (jeweils einschließlich) zuzüglich des Weitenbonus des gewürfelten Windes und soll zur Gesamtweite des Skispringers addiert werden
-- Nach jedem Sprung sollen die aktuelle Gesamtweite des Skispringers, die zufällige Weite des Sprungs, der Weitenbonus des Windes und die Bezeichnung des Windes ausgegeben werden
 - Abschließend soll der Skispringer mit der größten Gesamtweite als Gewinner ausgegeben werden; bei Gleichstand gewinnt der Skispringer, der in der Eingabereihenfolge zuerst kam
 
 ## Beispielhafte Konsolenausgabe
 
 ```
-Wie viele Skispringer nehmen teil? 2
+Wie viele Skispringer nehmen teil?: 2
 Name des Skispringers: Anna
 Name des Skispringers: Bob
 
 Runde 1:
-Anna: Gesamtweite 98 m (Weite 98 m, Bonus 0 m, Windstille)
-Bob: Gesamtweite 91 m (Weite 96 m, Bonus -5 m, Rückenwind)
+Anna: Gesamtweite 98m (Weite 98 m, Bonus 0m, Windstille)
+Bob: Gesamtweite 91m (Weite 96 m, Bonus -5m, Gegenwind)
 
 Runde 2:
-Anna: Gesamtweite 205 m (Weite 102 m, Bonus 5 m, Gegenwind)
-Bob: Gesamtweite 179 m (Weite 88 m, Bonus 0 m, Windstille)
+Anna: Gesamtweite 205m (Weite 102 m, Bonus 5m, Rückenwind)
+Bob: Gesamtweite 179m (Weite 88 m, Bonus 0m, Windstille)
 
 Runde 3:
-Anna: Gesamtweite 299 m (Weite 99 m, Bonus -5 m, Rückenwind)
-Bob: Gesamtweite 282 m (Weite 98 m, Bonus 5 m, Gegenwind)
+Anna: Gesamtweite 299m (Weite 99m, Bonus -5m, Gegenwind)
+Bob: Gesamtweite 282m (Weite 98m, Bonus 5m, Rückenwind)
 
 Anna gewinnt!
 ```

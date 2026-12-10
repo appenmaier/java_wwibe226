@@ -30,7 +30,7 @@ public class MainClass { // 0,5
         WindDice windDice = new WindDice(); // 0,5
         Random random = new Random(); // 0,5
 
-        System.out.print("Wie viele Skispringer nehmen teil? "); // 0,5
+        System.out.print("Wie viele Skispringer nehmen teil?: "); // 0,5
         int count = scanner.nextInt(); // 1
 
         List<SkiJumper> jumpers = new ArrayList<>(); // 0,5
@@ -48,8 +48,8 @@ public class MainClass { // 0,5
                 int bonus = wind.getDistanceBonusInMeters(); // 0,5
                 jumper.addDistance(distance + bonus); // 0,5
                 System.out.println(jumper.getName() + ": Gesamtweite "
-                        + jumper.getTotalDistanceInMeters() + " m (Weite "
-                        + distance + " m, Bonus " + bonus + " m, "
+                        + jumper.getTotalDistanceInMeters() + "m (Weite "
+                        + distance + "m, Bonus " + bonus + "m, "
                         + wind.getDescription() + ")"); // 1
             }
             System.out.println();
