@@ -1,14 +1,14 @@
-# Aufgabe 3 (30 Punkte)
+# Aufgabe 3 (32 Punkte)
 
-1. Erstelle die Klassen **TrackDetails** (5 Punkte) und **DjSet** (17 Punkte) anhand des abgebildeten Klassendiagramms. Die Klassen **Track** und **TrackStyle** sind bereits vollständig implementiert und müssen nicht erstellt werden.
+1. Erstelle die Klassen **TrackDetails** (5 Punkte) und **DjSet** (18 Punkte) anhand des abgebildeten Klassendiagramms. Die Klassen **Track** und **TrackStyle** sind bereits vollständig implementiert und müssen nicht erstellt werden.
 
-2. Erstelle die ausführbare Klasse **MainClass** (8 Punkte) wie folgt: Erstelle das DJ-Set **Trance Classics** sowie die drei Tracks **Sandstorm** (Interpret Darude, Uplifting Trance, 136 BPM, 225 Sekunden), **Adagio for Strings** (Interpret Tiësto, Uplifting Trance, 138 BPM, 420 Sekunden) und **Children** (Interpret Robert Miles, Dream Trance, 136 BPM, 237 Sekunden), füge dem DJ-Set die 3 Tracks hinzu und lasse Dir dynamisch alle Uplifting-Trance-Tracks sowie die durchschnittliche BPM aller Tracks auf der Konsole ausgeben.
+2. Erstelle die ausführbare Klasse **MainClass** (9 Punkte) wie folgt: Erstelle das DJ-Set **Trance Classics** sowie die drei Tracks **Sandstorm** (Interpret Darude, Uplifting Trance, 136 BPM, 225 Sekunden), **Adagio for Strings** (Interpret Tiësto, Uplifting Trance, 138 BPM, 420 Sekunden) und **Children** (Interpret Robert Miles, Dream Trance, 136 BPM, 237 Sekunden), füge dem DJ-Set die 3 Tracks hinzu und lasse Dir dynamisch alle Uplifting-Trance-Tracks sowie die durchschnittliche BPM aller Tracks auf der Konsole ausgeben.
 
 ## Hinweise zur Klasse _DjSet_
 
 - Die Methode **void addTrack(track: Track)** soll der Trackliste den eingehenden Track hinzufügen (1 Punkt)
 - Die Methode **List<Track> getTracksByStyle(style: TrackStyle)** soll alle Tracks mit dem eingehenden Stil zurückgeben (4 Punkte)
-- Die Methode **double getAverageBpm()** soll die durchschnittliche BPM aller Tracks zurückgeben; hat das DJ-Set keine Tracks, soll **0** zurückgegeben werden (5,5 Punkte)
+- Die Methode **double getAverageBpm()** soll die durchschnittliche BPM aller Tracks zurückgeben; hat das DJ-Set keine Tracks, soll **0** zurückgegeben werden (6,5 Punkte)
 - Die Methode **String toString()** soll das DJ-Set in der Form **[Name] ([Anzahl der Tracks] Tracks): [Tracks]** zurückgeben (1,5 Punkte)
 
 ## Klassendiagramm

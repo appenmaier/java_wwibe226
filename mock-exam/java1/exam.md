@@ -7,14 +7,14 @@
 - Es kann davon ausgegangen werden, dass sämtliche Klassen entsprechende Implementierungen der Object-Methoden besitzen
 - Sofern nicht anders angegeben sollen Konstruktoren, Setter, Getter sowie die Object-Methoden wie in der Vorlesung gezeigt implementiert werden
 - Die Konsolenausgaben-Methoden der Klasse **PrintStream** dürfen sinnvoll gekürzt geschrieben werden (zum Beispiel **syso("Hello World")** statt **System.out.println("Hello World")**)
-- Methoden- und Attributsbezeichner dürfen sinnvoll gekürzt geschrieben werden (zum Beispiel **getTRIE()** statt **getTotalRevenueInEuro()**)
+- Methoden- und Attributsbezeichner dürfen sinnvoll gekürzt geschrieben werden (zum Beispiel **getTPS()** statt **getTotalPortionsSold()**)
 
 ## Aufgaben
 
 - [Aufgabe 1 (18 Punkte)](task-1.md) ([Musterlösung](solution-1.md))
 - [Aufgabe 2 (22 Punkte)](task-2.md) ([Musterlösung](solution-2.md))
-- [Aufgabe 3 (30 Punkte)](task-3.md) ([Musterlösung](solution-3.md))
-- [Aufgabe 4 (32 Punkte)](task-4.md) ([Musterlösung](solution-4.md))
+- [Aufgabe 3 (32 Punkte)](task-3.md) ([Musterlösung](solution-3.md))
+- [Aufgabe 4 (31 Punkte)](task-4.md) ([Musterlösung](solution-4.md))
 
 ## Wörterbuch
 
