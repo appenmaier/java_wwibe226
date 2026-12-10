@@ -1,0 +1,75 @@
+# Aufgabe 2 (22 Punkte)
+
+Erstelle die Klasse **WindDice** (4,5 Punkte) sowie die ausführbare Klasse **MainClass** (17,5 Punkte) anhand des abgebildeten Klassendiagramms. Die Klassen **Wind** und **SkiJumper** sind bereits vollständig implementiert und müssen nicht erstellt werden. Orientiere Dich bei der Konsolenausgabe am abgebildeten Beispiel.
+
+## Hinweis zur Klasse _WindDice_
+
+Die Methode **Wind rollTheDice()** soll mit einem Zufallszahlenwürfel von 0 bis 5 würfeln und anhand der gewürfelten Zahl einen Wind zurückgeben: bei einer **0** Rückenwind, bei einer **1**, **2** oder **3** Windstille und bei einer **4** oder **5** Gegenwind.
+
+## Spielablauf
+
+- Zu Beginn des Wettkampfs soll die Anzahl der Skispringer eingegeben werden
+- Anschließend sollen die Namen aller Skispringer eingegeben werden; die Skispringer sollen in einer Liste gespeichert werden
+- Der Wettkampf besteht aus **3 Runden**; in jeder Runde springt jeder Skispringer einmal
+- Bei jedem Sprung soll zunächst der Wind gewürfelt werden; die Sprungweite ergibt sich aus einer zufälligen Weite zwischen **80** und **120** Metern (jeweils einschließlich) zuzüglich des Weitenbonus des gewürfelten Windes und soll zur Gesamtweite des Skispringers addiert werden
+- Abschließend soll der Skispringer mit der größten Gesamtweite als Gewinner ausgegeben werden; bei Gleichstand gewinnt der Skispringer, der in der Eingabereihenfolge zuerst kam
+
+## Beispielhafte Konsolenausgabe
+
+```
+Wie viele Skispringer nehmen teil?: 2
+Name des Skispringers: Anna
+Name des Skispringers: Bob
+
+Runde 1:
+Anna: Gesamtweite 98m (Weite 98m, Bonus 0m, Windstille)
+Bob: Gesamtweite 91m (Weite 96m, Bonus -5m, Gegenwind)
+
+Runde 2:
+Anna: Gesamtweite 205m (Weite 102m, Bonus 5m, Rückenwind)
+Bob: Gesamtweite 179m (Weite 88m, Bonus 0m, Windstille)
+
+Runde 3:
+Anna: Gesamtweite 299m (Weite 99m, Bonus -5m, Gegenwind)
+Bob: Gesamtweite 282m (Weite 98m, Bonus 5m, Rückenwind)
+
+Anna gewinnt!
+```
+
+## Klassendiagramm
+
+```mermaid
+classDiagram
+    MainClass o-- SkiJumper
+    MainClass o-- WindDice
+    WindDice o-- Wind
+
+    class MainClass {
+        +main(args: String[]) void$
+    }
+
+    class SkiJumper {
+        -name: String #123;final#125;
+        -totalDistanceInMeters: int
+        +SkiJumper(name: String)
+        +getName() String
+        +getTotalDistanceInMeters() int
+        +addDistance(distanceInMeters: int) void
+    }
+
+    class WindDice {
+        +rollTheDice() Wind
+    }
+
+    class Wind {
+        <<enumeration>>
+        TAILWIND
+        CALM
+        HEADWIND
+        -description: String #123;final#125;
+        -distanceBonusInMeters: int #123;final#125;
+    }
+
+    style MainClass fill:#fff,stroke:#000
+    style WindDice fill:#fff,stroke:#000
+```
