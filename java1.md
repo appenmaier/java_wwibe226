@@ -43,7 +43,7 @@
   - [LEGO-Wiederholung 4: Vererbung und Polymorphie](skript/java1/lego-repetition4.md)
 - Termin 10, 10.12.2026
   - [LEGO-Wiederholung 5: Schnittstellen (Interfaces)](skript/java1/lego-repetition5.md)
-  - Klausurvorbereitung
+  - [Klausurvorbereitung: Probeklausur](mock-exam/java1/exam.md)
 
 ## Gestaltungsprinzipien
 
