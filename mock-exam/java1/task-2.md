@@ -2,7 +2,7 @@
 
 Erstelle die Klasse **WindDice** (5,5 Punkte) sowie die ausführbare Klasse **MainClass** (16,5 Punkte) anhand des abgebildeten Klassendiagramms. Die Klassen **Wind** und **SkiJumper** sind bereits vollständig implementiert und müssen nicht erstellt werden. Orientiere Dich bei der Konsolenausgabe am abgebildeten Beispiel.
 
-## Hinweis zur Klasse WindDice
+## Hinweis zur Klasse _WindDice_
 
 Die Methode **Wind rollTheDice()** soll mit einem Zufallszahlenwürfel von 0 bis 5 würfeln und anhand der gewürfelten Zahl einen Wind zurückgeben: bei einer **0** Rückenwind, bei einer **1**, **2** oder **3** Windstille und bei einer **4** oder **5** Gegenwind.
 

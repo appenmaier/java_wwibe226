@@ -4,7 +4,7 @@
 
 2. Erstelle die ausführbare Klasse **MainClass** (8 Punkte) wie folgt: Erstelle das DJ-Set **Trance Classics** sowie die drei Tracks **Sandstorm** (Interpret Darude, Uplifting Trance, 136 BPM, 225 Sekunden), **Adagio for Strings** (Interpret Tiësto, Uplifting Trance, 138 BPM, 420 Sekunden) und **Children** (Interpret Robert Miles, Dream Trance, 136 BPM, 237 Sekunden), füge dem DJ-Set die 3 Tracks hinzu und lasse Dir dynamisch alle Uplifting-Trance-Tracks sowie die durchschnittliche BPM aller Tracks auf der Konsole ausgeben.
 
-## Hinweise zur Klasse DjSet
+## Hinweise zur Klasse _DjSet_
 
 - Die Methode **void addTrack(track: Track)** soll der Trackliste den eingehenden Track hinzufügen (1 Punkt)
 - Die Methode **List<Track> getTracksByStyle(style: TrackStyle)** soll alle Tracks mit dem eingehenden Stil zurückgeben (4 Punkte)
