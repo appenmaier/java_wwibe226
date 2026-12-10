@@ -8,16 +8,14 @@ public class WindDice { // 0,5
     public Wind rollTheDice() { // 0,5
         Random random = new Random(); // 0,5
         int randomNumber = random.nextInt(6); // 0,5
-        if (randomNumber == 0) { // 1
-            return Wind.TAILWIND; // 0,5
-        }
-        if (randomNumber <= 3) { // 1
-            return Wind.CALM; // 0,5
-        }
-        return Wind.HEADWIND; // 0,5
-    } // 5
+        return switch (randomNumber) { // 0,5
+            case 0 -> Wind.TAILWIND; // 0,5
+            case 1, 2, 3 -> Wind.CALM; // 1
+            default -> Wind.HEADWIND; // 0,5
+        };
+    } // 4
 
-} // 5,5
+} // 4,5
 ```
 
 ## Klasse _MainClass_
@@ -36,7 +34,9 @@ public class MainClass { // 0,5
         List<SkiJumper> jumpers = new ArrayList<>(); // 0,5
         for (int i = 0; i < count; i++) { // 1
             System.out.print("Name des Skispringers: "); // 0,5
-            jumpers.add(new SkiJumper(scanner.next())); // 1
+            String name = scanner.next(); // 0,5
+            SkiJumper jumper = new SkiJumper(name); // 1
+            jumpers.add(jumper); // 0,5
         }
         System.out.println();
 
@@ -63,7 +63,7 @@ public class MainClass { // 0,5
             }
         }
         System.out.println(winner.getName() + " gewinnt!"); // 0,5
-    } // 16
+    } // 17
 
-} // 16,5
+} // 17,5
 ```

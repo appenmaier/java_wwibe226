@@ -1,6 +1,6 @@
 # Aufgabe 2 (22 Punkte)
 
-Erstelle die Klasse **WindDice** (5,5 Punkte) sowie die ausführbare Klasse **MainClass** (16,5 Punkte) anhand des abgebildeten Klassendiagramms. Die Klassen **Wind** und **SkiJumper** sind bereits vollständig implementiert und müssen nicht erstellt werden. Orientiere Dich bei der Konsolenausgabe am abgebildeten Beispiel.
+Erstelle die Klasse **WindDice** (4,5 Punkte) sowie die ausführbare Klasse **MainClass** (17,5 Punkte) anhand des abgebildeten Klassendiagramms. Die Klassen **Wind** und **SkiJumper** sind bereits vollständig implementiert und müssen nicht erstellt werden. Orientiere Dich bei der Konsolenausgabe am abgebildeten Beispiel.
 
 ## Hinweis zur Klasse _WindDice_
 
