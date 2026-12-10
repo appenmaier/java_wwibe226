@@ -3,7 +3,7 @@ package model;
 /**
  * Represents a LEGO figure with a head, torso, legs, optional head gear, and up to two tools.
  */
-public class LegoFigure {
+public class LegoFigure implements Equippable {
 
    /* Attributes */
    private final LegoFigureHead head;
@@ -99,6 +99,42 @@ public class LegoFigure {
    public String toString() {
       return "LegoFigure [head=" + head + ", torso=" + torso + ", legs=" + legs + ", headGear="
             + headGear + ", leftTool=" + leftTool + ", rightTool=" + rightTool + "]";
+   }
+
+   /**
+    * Equips the figure with the given tool unless it is already fully equipped.
+    *
+    * @param tool the tool identifier
+    */
+   @Override
+   public void equip(String tool) {
+      if (isFullyEquipped()) {
+         return;
+      }
+
+      if (rightTool == null) {
+         rightTool = tool;
+      } else {
+         leftTool = tool;
+      }
+   }
+
+   /**
+    * Checks whether both hands of the figure hold a tool.
+    *
+    * @return {@code true} if the left and the right tool are set
+    */
+   @Override
+   public boolean isFullyEquipped() {
+      /* Alternative A */
+      // if (rightTool != null && leftTool != null) {
+      // return true;
+      // } else {
+      // return false;
+      // }
+
+      /* Alternative B */
+      return rightTool != null && leftTool != null;
    }
 
 }
