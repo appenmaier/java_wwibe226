@@ -1,4 +1,4 @@
-# Aufgabe 4 (32 Punkte)
+# Aufgabe 4 (31 Punkte)
 
 ## Klasse _CraftStall_
 
@@ -17,10 +17,10 @@ public class CraftStall extends AbstractStall { // 1
 
     @Override
     public double getRevenueInEuro() { // 0,5
-        return itemsSold * pricePerItemInEuro; // 1
-    } // 1,5
+        return itemsSold * pricePerItemInEuro; // 0,5
+    } // 1
 
-} // 6
+} // 5,5
 ```
 
 ## Klasse _ChristmasMarket_
@@ -36,28 +36,30 @@ public class ChristmasMarket { // 0,5
         this.stalls = stalls; // 0,5
     } // 1,5
 
-    public double getTotalRevenueInEuro() { // 0,5
-        double total = 0; // 0,5
+    public int getTotalPortionsSold() { // 0,5
+        int total = 0; // 0,5
         for (AbstractStall stall : stalls) { // 1
-            total += stall.getRevenueInEuro(); // 1
+            if (stall instanceof FoodStall foodStall) { // 1
+                total += foodStall.getPortionsSold(); // 1
+            }
         }
         return total; // 0,5
-    } // 3,5
+    } // 4,5
 
     public AbstractStall getTopStall() { // 0,5
         if (stalls.size() == 0) { // 1
             return null; // 0,5
         }
         AbstractStall top = stalls.get(0); // 0,5
-        for (AbstractStall stall : stalls) { // 0,5
-            if (stall.getRevenueInEuro() > top.getRevenueInEuro()) { // 0,5
+        for (AbstractStall stall : stalls) { // 1
+            if (stall.getRevenueInEuro() > top.getRevenueInEuro()) { // 1
                 top = stall; // 0,5
             }
         }
         return top; // 0,5
-    } // 4
+    } // 5
 
-} // 10,5
+} // 12,5
 ```
 
 ## Klasse _StallReader_
@@ -71,9 +73,6 @@ public class StallReader { // 0,5
         Scanner scanner = new Scanner(file); // 0,5
         while (scanner.hasNextLine()) { // 1
             String line = scanner.nextLine(); // 0,5
-            if (line.length() == 0 || line.charAt(0) == '#') { // 1,5
-                continue; // 0,5
-            }
             String[] tokens = line.split(";"); // 1
             String name = tokens[0]; // 0,5
             int boothNumber = Integer.parseInt(tokens[1]); // 1
@@ -82,13 +81,13 @@ public class StallReader { // 0,5
             double price = Double.parseDouble(tokens[4]); // 1
             if (type.equals("F")) { // 1
                 stalls.add(new FoodStall(name, boothNumber, sold, price)); // 1
-            } else if (type.equals("C")) { // 1
+            } else { // 0,5
                 stalls.add(new CraftStall(name, boothNumber, sold, price)); // 1
             }
         }
         scanner.close(); // 0,5
         return stalls; // 0,5
-    } // 15
+    } // 12,5
 
-} // 15,5
+} // 13
 ```
